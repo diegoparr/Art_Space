@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Art Space</string>
+
+    <!-- Títulos de las obras -->
+    <string name="art_1_title">St Michael Archangel</string>
+    <string name="art_2_title">Ivan The Terrible and His Son </string>
+    <string name="art_3_title">Lucifer</string>
+    <string name="art_4_title">Man In a Bowler Hat</string>
+    <string name="art_5_title">Accolade</string>
+    <string name="art_6_title">The Blind\'s Man Meal</string>
+    <string name="art_7_title">Loving Vincent Frame </string>
+    <string name="art_8_title">Mona Lisa</string>
+    <string name="art_9_title">The Swing</string>
+    <string name="art_10_title">The Old Guitarist</string>
+
+    <!-- Autores y años -->
+    <string name="art_1_author">Guido Reni (1636)</string>
+    <string name="art_2_author">Ilya Repin (1883–1885)</string>
+    <string name="art_3_author">Franz von Stuck (1890)</string>
+    <string name="art_4_author">Rene Magritte (1964)</string>
+    <string name="art_5_author">Edmund Blair Leighton (1901)</string>
+    <string name="art_6_author">Pablo Picasso (1903)</string>
+    <string name="art_7_author">BreakThru Films artists team (2017)</string>
+    <string name="art_8_author">Leonardo da Vinci (1503–1515)</string>
+    <string name="art_9_author">Jean-Honoré Fragonard (1767)</string>
+    <string name="art_10_author">Pablo Picasso (1903–1904)</string>
+</resources>
